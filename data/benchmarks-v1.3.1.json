@@ -1,0 +1,3702 @@
+{
+  "releaseVersion": "1.3.1",
+  "revalidatedAt": "2026-12-14",
+  "license": "CC-BY-4.0",
+  "publisher": "Bond Clean Brisbane",
+  "homepage": "https://bondcleanbrisbane.com/",
+  "pricingBandsAudIncGst": {
+    "oneBedApartment": {
+      "low": 310,
+      "high": 380
+    },
+    "twoBedUnit": {
+      "low": 390,
+      "high": 555
+    },
+    "threeBedTwoBathHouse": {
+      "low": 610,
+      "high": 765
+    },
+    "fourBedTwoBathHouse": {
+      "low": 730,
+      "high": 915
+    }
+  },
+  "pmExitStudy": {
+    "includedAgencies": 42,
+    "totals": {
+      "citesForm14a": 7,
+      "citesForm14aPct": 17,
+      "citesRta": 19,
+      "citesRtaPct": 45,
+      "genericChecklistWithoutForm14a": 35,
+      "genericChecklistWithoutForm14aPct": 83,
+      "carpetMentioned": 27,
+      "carpetMentionedPct": 64,
+      "carpetBlanketAllLeases": 8,
+      "carpetBlanketAllLeasesPct": 19,
+      "carpetConditionalOnly": 10,
+      "carpetConditionalOnlyPct": 24,
+      "carpetRecommendedAmbiguous": 9,
+      "carpetRecommendedAmbiguousPct": 21,
+      "carpetBlanketShareOfCarpetMentionersPct": 30,
+      "requiresPestFleaCert": 23,
+      "requiresPestFleaCertPct": 55,
+      "discloses3DayRule": 8,
+      "discloses3DayRulePct": 19,
+      "omits3DayRule": 34,
+      "omits3DayRulePct": 81,
+      "mentionsBondForm4": 4,
+      "mentionsBondForm4Pct": 10,
+      "promotesPreferredCleaner": 8,
+      "promotesPreferredCleanerPct": 19,
+      "notesOpenTenantChoice": 4,
+      "notesOpenTenantChoicePct": 10,
+      "requiresUtilitiesOn": 1,
+      "requiresUtilitiesOnPct": 2,
+      "mentionsFairWear": 23,
+      "mentionsFairWearPct": 55,
+      "pdfChecklistsCount": 21,
+      "pdfChecklistsPct": 50,
+      "failPoints": {
+        "ceilingFans": {
+          "count": 17,
+          "pct": 40
+        },
+        "acFilters": {
+          "count": 12,
+          "pct": 29
+        },
+        "rangehoodFilters": {
+          "count": 22,
+          "pct": 52
+        },
+        "windowTracks": {
+          "count": 17,
+          "pct": 40
+        },
+        "venetianBlinds": {
+          "count": 20,
+          "pct": 48
+        },
+        "garageOilCobwebs": {
+          "count": 21,
+          "pct": 50
+        },
+        "binWash": {
+          "count": 13,
+          "pct": 31
+        },
+        "wallSugarSoap": {
+          "count": 7,
+          "pct": 17
+        }
+      }
+    },
+    "agencies": [
+      {
+        "name": "Place Estate Agents",
+        "domain": "eplace.com.au",
+        "segment": "Multi-Office Brisbane Groups",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": true,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Image Property",
+        "domain": "imageproperty.com.au",
+        "segment": "Multi-Office Brisbane Groups",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Position One Property",
+        "domain": "positionone.com.au",
+        "segment": "Multi-Office Brisbane Groups",
+        "area": "Inner South & Greater Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": true,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "rpets and other floor coverings, The floor, Appliances like ceiling fans and light fittings, all of which are great dust collectors, Other often overloo"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": true,
+            "snippet": "colour, repaint it in its original colour, Remove temporary wallpaper you've put up, Paint over or clean scuff marks caused by furniture hitting the walls. Update Utilities and Services Cancel any"
+          }
+        }
+      },
+      {
+        "name": "Purpose Real Estate",
+        "domain": "purposerealestate.com.au",
+        "segment": "Multi-Office Brisbane Groups",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": true,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "ts V1 27.08.2021 - Jill Smith o dust fans o wipe outside of air conditioning units, clean filters o clean out any cupboards or wardrobes o dust and clean skirting boards o vacuum and wa"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "efrost freezer (if supplied) o Clean cooktop, grill o Clean rangehood including filter o Clean any exhaust fans o clean sink and taps (including descaling) o clean wi"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "Please ask your Property Manager if unsure. • How to Clean window tracks? Carefully run a toothbrush along the tracks to loosen the dirt. Vacuum with a"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "painted at your expense. • Check and clean all curtains and blinds are free of dirt, dust and marks. Venetian blinds need to be wiped clean slat b"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "red) Outside • Secateurs/pruning scissors • outdoor broom • cobweb remover • lawn mower & edge trimmer • Weed killer • Driveway & garage floor deg"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "lights are working, if not working replace with new bulbs o Clean rubbish bins Other • Move ALL your possessions from the property • Complete the Exit conditi"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Living Here Cush Partners",
+        "domain": "livingherecushpartners.com.au",
+        "segment": "Multi-Office Brisbane Groups",
+        "area": "Inner Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": true,
+        "discloses3DayRule": true,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "uired under your lease). Don't forget \"easy-to-miss\" areas: ceiling fans, light fittings, skirting boards, and behind appliances. The NBN box (if applic"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "@realty Property Management QLD",
+        "domain": "atrealtysupport.com.au",
+        "segment": "Multi-Office Brisbane Groups",
+        "area": "Greater Brisbane & QLD",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": true,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Ray White Sunnybank",
+        "domain": "raywhitesunnybank.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Southside Brisbane",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "blanket_all_leases",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "Clean sink, especially drain holes, drainers and tap ware. Range hood exhaust and filter- filter can be removed and cleaned. BATHROOM ● Clean all walls, floors, mirrors and win"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "RAL ● ● ● ● ● ● ● ● ● Vacuum and clean all sliding door and window tracks. Sweep or mop all non carpeted floors, removing any marks. Clean Carpets by reg"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "ttings, and insect/security screens etc. Clean curtains and blinds. Refer to Agent for method advice. Remove all cobwebs and insect marks and nest"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "ns and blinds. Refer to Agent for method advice. Remove all cobwebs and insect marks and nests. KITCHEN ● ● ● ● ● ● Clean inside and outside of all"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "any oil residue from concrete, pavers, paths, driveways. ● Empty Council bins and place bins out on footpath for next collection ● Close and lock garage door"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Ray White Sherwood",
+        "domain": "raywhitesherwood.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Western Suburbs",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": true,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "d around laundry tub, cabinets, shelves, drawers, tap ware. AIR-CONDITIONERS Clean all air conditioner units and filters. VERANDAH, DECKS, OUTDOOR AREAS Sweep and mop, clean railings, glass and lig"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "Clean sink, especially drain holes, drainers and tap ware. Range hood exhaust and filter- filter can be removed and cleaned. BATHROOM Clean all walls, floors, mirrors and win"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "g product. GENERAL Vacuum and clean all sliding doors and window tracks. Sweep and/or mop all non carpeted floors, removing any marks. Carpets are"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "ings, and insect/security screens etc. Clean curtains and blinds. Refer to Agent for method advice. Clean in wardrobes, shelves, drawers and m"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "rawers and mirrored doors. Remove scuff marks. Remove all cobwebs and insect marks and nests. KITCHEN Clean inside and outside of all"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "l residue from concrete, pavers, paths, driveways. Ensure Council bins are empty OR place bins out on footpath for next collection Close and lock garage door,"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Ray White Mansfield",
+        "domain": "raywhitemansfield.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Southside Brisbane",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "aned and insect-free ☐ Floors and skirting boards cleaned ☐ Ceiling fans dusted (if applicable) ☐ Mirrors, including wardrobe mirrors, cleaned ☐ Exhaust"
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "ing order ☐ Inventory items accounted for (if applicable) ☐ Air conditioner filters cleaned (if applicable) ☐ Kitchen Task Completed Oven and grill thoroughly clea"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "d Oven and grill thoroughly cleaned; drip trays degreased ☐ Range hood and filters cleaned (if applicable) ☐ Cupboards cleaned inside and out, including tops ☐ S"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "amaged drapes Dead insects in light fittings Unclean window/door tracks Chipped tiles If you need assistance or would like referrals to professional cl"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "nsure the following are completed: Task Completed Curtains, blinds, and window coverings cleaned or dry cleaned as required ☐ Insect screens remov"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "d ☐ Wall marks removed with appropriate cleaning products ☐ Cobwebs removed from ceilings, corners, and walls ☐ Light fittings cleaned and insect-f"
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "LJ Hooker Property Complete",
+        "domain": "propertycomplete.ljhooker.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Greater Brisbane South",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "hood Bathrooms, showers and grout Window tracks and screens Ceiling fans and light fittings Skirting boards and doors Cupboards, drawers and wardrobes C"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "ion to: Kitchen appliances, including the oven, cooktop and rangehood Bathrooms, showers and grout Window tracks and screens Ceiling fans and light f"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "he oven, cooktop and rangehood Bathrooms, showers and grout Window tracks and screens Ceiling fans and light fittings Skirting boards and doors Cupboards"
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "the keys, ensure: All personal belongings have been removed Rubbish bins have been emptied Storage areas, sheds and garages are cleared Mail has been redirected A final w"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Harcourts Solutions Brisbane",
+        "domain": "harcourtssolutions.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "North & Inner West Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Harcourts Kingsberry QLD",
+        "domain": "kingsberry.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Queensland",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": true,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": true,
+        "notesOpenTenantChoice": true,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Elders Real Estate Paddington",
+        "domain": "paddington.eldersrealestate.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Inner West Brisbane",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "blanket_all_leases",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "e and outside of oven, griller, doors, trays, racks, glass. Range hood exhaust and filter -filter can be removed and cleaned. Clean inside, outside and around laundry tub, cabin"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "checklist to maximise your bond refund General ¨ Vacuum all sliding door tracks and clean tracks. ¨ Sweep or mop all non carpeted floors, removing any marks. ¨"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "s of all doors, all other fittings etc ¨ Clean curtains and blinds. Refer to Agent for method advice. ¨ Remove all cobwebs and insect marks and ne"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "and blinds. Refer to Agent for method advice. ¨ Remove all cobwebs and insect marks and nests. ¨ Clean inside and outside of all cupboards and doo"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "d around laundry tub, cabinets, shelves, drawers, tap ware. Empty Council bins and place bins out on footpath for next collection. Return pool to condition as"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Elders Real Estate QLD (Vacate Pack)",
+        "domain": "emerald.eldersrealestate.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Queensland",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": true,
+        "discloses3DayRule": true,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": true,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "baked on food)Range hood & filters cleaned Air Conditioners/ceiling fans: Filters cleaned, Ceiling Fans cleaned Appliances: Cleaned out (washing machine"
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "leaner to remove baked on food)Range hood & filters cleaned Air Conditioners/ceiling fans: Filters cleaned, Ceiling Fans cleaned Appliances: Cleaned out (washing machine filters, toaster, microwave, dishwas"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "n: Oven cleaned,(using oven cleaner to remove baked on food)Range hood & filters cleaned Air Conditioners/ceiling fans: Filters cleaned, Ceiling Fans cleaned Appliances: Cleaned out (washing machine filters"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "eens to be removed carefully and hosed and brushed Windows, Windowsills and tracks to be vacuumed and cleaned Doors, door frames and tracks to be left clean and u"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "Windows: Glass, Screens, tracks cleaned inside and out and blinds & curtains inside. Garage& Shed: cleaned, including any oil/grease on floor, ro"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "to be removed from walls with sugar soap or similar product Cobwebs to be removed from ceiling cornices and walls All light fittings to be cleaned"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "ed, whipper snipped and all rubbish removed, gardens weeded Wheelie Bins: Empty & washed out thoroughly Lawns and garden beds: Lawns mowed and garden beds free of wee"
+          },
+          "wallSugarSoap": {
+            "hit": true,
+            "snippet": "cks to be left clean and undamaged Marks to be removed from walls with sugar soap or similar product Cobwebs to be removed from ceiling cornices and walls All li"
+          }
+        }
+      },
+      {
+        "name": "Elders Curra Country (SEQ)",
+        "domain": "curracountry.eldersrealestate.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "SEQ North",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "blanket_all_leases",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "removed from ceiling cornices & walls All light fittings & ceiling fans to be cleaned & free from insects All floors & skirting boards to be washed Cle"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "be cleaned. Drip trays & glass to be cleaned of all grease Rangehood to be cleaned, including the filters (where applicable) Sink taps & disposal unit (if applicable) to be cleaned & p"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "d or brushed to remove dirt / dust (if applicable) Windows, windowsills and tracks to be cleaned thoroughly - glass to be streak-free Doors & doorframes to be lef"
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "& undamaged Marks to be removed from walls with sugar soap Cobwebs to be removed from ceiling cornices & walls All light fittings & ceiling fans t"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "rement to be left in the gardens or around the property All garbage bins to be reasonably clean and either emptied or left roadside for rubbish collection Driveways, carports, garages and any co"
+          },
+          "wallSugarSoap": {
+            "hit": true,
+            "snippet": "rames to be left clean & undamaged Marks to be removed from walls with sugar soap Cobwebs to be removed from ceiling cornices & walls All light fittings & ceilin"
+          }
+        }
+      },
+      {
+        "name": "South Brisbane First National",
+        "domain": "sbfn.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Inner South Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": true,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": true,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Professionals Rentals QLD",
+        "domain": "rentals.professionals.com.au",
+        "segment": "Major Brisbane Franchise Offices",
+        "area": "Greater Brisbane & QLD",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Metrocity Realty",
+        "domain": "metrocityrealty.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "West End & Inner South",
+        "sourceKinds": [
+          "html",
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "blanket_all_leases",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "ning of ovens, grillers, hotplates and exhausts Cleaning of ceiling fans, light fittings and air conditioning vents Cleaning of windows, window tracks a"
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "s and exhausts Cleaning of ceiling fans, light fittings and air conditioning vents Cleaning of windows, window tracks and flyscreens Removal of cobwebs, inside and out"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "Clean sink, especially drain holes, drainers and tap ware. Range hood exhaust and filter- filter can be removed and cleaned. Dishwasher - wipe over internal door, remove debris"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "ht fittings and air conditioning vents Cleaning of windows, window tracks and flyscreens Removal of cobwebs, inside and out Mowing and edging of lawns We"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "ings, and insect/security screens etc. Clean curtains and blinds. Refer to Agent for method advice. Remove all cobwebs and insect marks and ne"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "leaning of windows, window tracks and flyscreens Removal of cobwebs, inside and out Mowing and edging of lawns Weeding of gardens Removal of rubbis"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "any oil residue from concrete, pavers, paths, driveways. Empty Council bins and place bins out on footpath for next collection Close and lock garage door"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Pat Barrett Realty",
+        "domain": "patbarrettrealty.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Bayside & Redlands",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": true,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "All switches & power points should be dust and mark free • Ceiling Fans: Fans blades & body should be cleaned top and bottom • Clothes Dryer: (where ap"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "eaning. (Mr Muscle or Selleys are recommended products ). • Rangehood: Filters to be removed and cleaned, external surfaces to be cleaned and grease removed."
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "ding Doors: Glass to be cleaned inside and out (if lowset). Window tracks and door tracks cleaned. Flyscreens and window sills cleaned. (Screens are usua"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "from top to bottom (sugar soap is effective) • Verticals & Venetian Blinds, Curtains or Drapes: These must be left clean. Venetians dusted, curtains and d"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "las & Garages: Floors should be swept or washed, grease and oil marks removed and garage doors hosed down (be careful not to wet remote mechanisms if"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "rty • Rubbish: All personal rubbish must be removed and the wheelie bins washed • Pets: Where a pet has been kept on the premises at any time during your ten"
+          },
+          "wallSugarSoap": {
+            "hit": true,
+            "snippet": "essure hosing of mesh is acceptable also. • Walls: Marks on walls removed and grubby walls should be washed from top to bottom (sugar soap is effective) • Verticals & Venetian Blinds, Curtains or Drapes: These must be"
+          }
+        }
+      },
+      {
+        "name": "All About Real Estate QLD",
+        "domain": "allaboutre.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "d residue can build up over time. Clean oven, stovetop, and rangehood (including filters) Wipe down splashbacks, benches, and countertops Clean sink, taps, and remove"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "weep or mop hard floors Clean windows internally, including tracks and sills These areas are commonly inspected by property managers during final inspection"
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "ean skirting boards, doors, door frames, and handles Remove cobwebs from ceilings and corners Clean light switches, power points, and light fitting"
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Brisbane Property Market",
+        "domain": "brisbanepropertymarket.com",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "blanket_all_leases",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "ornices & walls and all outdoors areas All light fittings & ceiling fans to be cleaned and free from insects with working light globes. Bulbs to be corr"
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "hroughout the property to be cleaned Air vents to be dusted Air conditioner filters to be cleaned or replaced Venetians to be washed thoroughly All verticals spot"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "er is to be cleaned. Drip trays to be cleaned of all grease Range hood to be cleaned including the filters and the light must be working All cupboards to be cleaned inside and out (don’"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "rushed carefully to remove dirt/dust Windows, window sills, window tracks and fly screens to be cleaned thoroughly. Tracks are to be wiped out with a wet"
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "nd garage. Smaller marks to be removed with a magic eraser. Cobwebs to be removed from ceiling cornices & walls and all outdoors areas All light fi"
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": true,
+            "snippet": "ed. Doors and doorframes to be left clean and undamaged All Walls to be washed down with a non-abrasive cleaner. Please do not remove existing hooks from walls and"
+          }
+        }
+      },
+      {
+        "name": "Property Management Brisbane Local (PMBL)",
+        "domain": "pmbl.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "d drawers. Kitchen Oven and Stovetop: Clean oven, stovetop, range hood, and exhaust fan thoroughly (remove grease and residue). Sink and Taps: Clean a"
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "nts and Light Switches: Wipe down all switches and outlets. Blinds and Curtains: Clean blinds and wash curtains or have them dry-cleaned - if reco"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "Wash all walls and ceilings. Remove all marks, smudges, and cobwebs. Floors: Vacuum and mop hard floors-professionally clean carpets (if required)."
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Baileux Real Estate QLD",
+        "domain": "baileux.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Queensland",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "and exhaust: wipe off any dust that has accumulated on the ceiling fan blades. Wipe dust off exhaust fans. Clean any fan switches/remotes. Windows and"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": ": wipe out all cupboards and draws inside and out. Oven and range hood: clean racks, oven, stovetop and range hood. Make sure the oven, oven door and"
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "the glass inside and out. Replace fly screens and clean any blinds. Ledges: wipe down any ledges inside such as the top of cupboards, window and d"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "help you. The bond clean checklist: Interior Walls: remove cobwebs, scrub off any marks and wipe down all walls. If there are any dents or holes t"
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Hugo Alexander Property Group",
+        "domain": "hugoalexander.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Inner Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "ing floors, skirting boards, windows, cupboards, wardrobes, ceiling fans, bathrooms, kitchens, balconies and garages. Commonly missed areas include: ove"
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "s include: oven trays and rangehood filters; window tracks; air-conditioning filters; shower screens and drains; the inside of cupboards; light switches and door fr"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "and garages. Commonly missed areas include: oven trays and rangehood filters; window tracks; air-conditioning filters; shower screens and drains; the inside of cupboards; light switches and door f"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "nly missed areas include: oven trays and rangehood filters; window tracks; air-conditioning filters; shower screens and drains; the inside of cupboards;"
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "RentStar Brisbane",
+        "domain": "rentstar.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": true,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": true,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Calibre Real Estate Brisbane",
+        "domain": "calibrerealestate.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Inner West Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": true,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "y coverings on windows in bedrooms and other private areas. Blinds, curtains, tinting or frosting all qualify. Serviced by plumbing and drainage a"
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Silver Downes Realty",
+        "domain": "silverdownesrealty.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & SEQ",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": true,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": true,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "ted, all lightbulbs are working including the lights in the rangehood. 4. Please ensure lawns are mowed, edged and gardens weeded, no earlier than 24"
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "sure council bins are emptied and cleaned. 7. Please ensure blinds and curtains have been cleaned or dry-cleaned, garages swept and mopped, includ"
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "ntrol is required with a receipt supplied. 6. Please ensure council bins are emptied and cleaned. 7. Please ensure blinds and curtains have been cleaned or dry-cleaned, garag"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Crowne Real Estate",
+        "domain": "crownerealestate.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Ipswich & Greater Brisbane West",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "blanket_all_leases",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "o remove any marks left behind.(including garage) Clean all ceiling fans. Clean air conditioner and filters. Clean all light fittings inside and out to"
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "eft behind.(including garage) Clean all ceiling fans. Clean air conditioner and filters. Clean all light fittings inside and out to remove dust and dead bugs. All light bulbs"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "uding oven trays and racks) Clean and degrease exhaust fans/range hood free from oil and grease residue. Clean all wardrobes inside and out including"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "ndows and sliding doors cleaned inside and outside Window / sliding door tracks cleaned free of bugs and dirt Window ledges and frames wiped over All window co"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "All window covering to be vacuumed to remove dust and webs. Venetian blinds to be dusted and wiped clean Curtains cleaned (do not wash without prior approv"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "ing All garbage bins empty - gurney out Remove all external cobwebs All lawns mowed, gardens tidy and weed free, edges trimmed and if necessary wee"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "nd decks. Hose concrete patio Gurney eves and guttering All garbage bins empty - gurney out Remove all external cobwebs All lawns mowed, gardens tidy and weed"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "CP QLD Property",
+        "domain": "cpqld.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & QLD",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "recommended_or_ambiguous",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Matter Property Brisbane",
+        "domain": "matterproperty.homes",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "and dust: To be removed inside and outside of the property Air conditioners: All filters to be removed and cleaned, outside of units to be wiped down, all remote controls to be left functional"
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "witches, phone and tv ports to be cleaned Window dressings: Blinds all to be dusted, curtains etc. to be washed, ironed, and rehung Walls, Ceiling"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "in compensation being taken towards repairs from the bond. Cobwebs and dust: To be removed inside and outside of the property Air conditioners: Al"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "nted belongings and rubbish to be removed from the property Wheelie bin to be emptied and returned to the yard Walls and Doors: External walls, doors, and security s"
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Centrepoint Realty QLD",
+        "domain": "centrepointrealty.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & SEQ",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "blanket_all_leases",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "l globes are intact and working. Clean all exhaust fans and air conditioning vents and covers. Clean filters in split system air conditioning units. Remove cobwebs inside and out of the p"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "drawers and cupboards inside and out, clean handles. Clean range hood and filters. Ensure globes are present and working. Bathrooms and Laundry... Clean glass s"
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "Clean all curtains, verticals and venetians. Check that all vertical blind weights and chains are intact and that blind cords are untangled. Wipe over all"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "lean filters in split system air conditioning units. Remove cobwebs inside and out of the property. Repair any chips to walls and frames. Kitchen.."
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Worth Real Estate",
+        "domain": "worthrealestate.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "North West Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "s, rangehood filters, window tracks, grout, shower screens, ceiling fans, skirting boards, inside cupboards and the build-up around taps and drains are"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "ce the standard recorded several years earlier. Oven racks, rangehood filters, window tracks, grout, shower screens, ceiling fans, skirting boards, inside c"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "orded several years earlier. Oven racks, rangehood filters, window tracks, grout, shower screens, ceiling fans, skirting boards, inside cupboards and the"
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Leotta & Co Property QLD",
+        "domain": "leottaco.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & QLD",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": true,
+        "discloses3DayRule": true,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Watt Realty",
+        "domain": "wattrealty.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "North Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Personal Property Managers Brisbane",
+        "domain": "ppmanagers.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "MPM Property Management (SEQ)",
+        "domain": "rentmpm.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & SEQ",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": true,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Rental Property Network",
+        "domain": "rentalpropertynetwork.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & QLD",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "LL ROOMS: • • • • • • • • • • • • • • • • All exhaust fans, ceiling fans and air conditioner vents are to be thoroughly cleaned. Venetian and Vertical b"
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "• • • • • • • • • • • • All exhaust fans, ceiling fans and air conditioner vents are to be thoroughly cleaned. Venetian and Vertical blinds to be wiped down thoroughly. All strings to be"
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "and hosed or brushed down to remove dirt and dust. Windows, window tracks and ledges are to be thoroughly cleaned. Doors and door frames to be left clean"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "onditioner vents are to be thoroughly cleaned. Venetian and Vertical blinds to be wiped down thoroughly. All strings to be attached and secure. All curtain"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "aned. Doors and door frames to be left clean and undamaged. Cobwebs to be removed from ceiling cornices and walls. If there are marks on walls thes"
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": true,
+            "snippet": "undamaged. Cobwebs to be removed from ceiling cornices and walls. If there are marks on walls these should be cleaned off with sugar soap or magic sponges. All light fittings to be cleaned and free from insects. All m"
+          }
+        }
+      },
+      {
+        "name": "That Property Management Group",
+        "domain": "thatpmg.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & SEQ",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "th the property to be returned to original positions. Clean venetian blinds and wash curtains. All garbage, bottles and rubbish to be removed from the prem"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "ses. The garage and/or storeroom to be cleaned out, free of cobwebs and grease marks removed from car space/garage. Bathrooms to be thoroughly clea"
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "EST Property",
+        "domain": "estproperty.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & SEQ",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "blanket_all_leases",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "cable) to be cleaned with commercial tile grout cleaner All ceiling fans to be cleaned and free of dust. Clean and polish all mirrors including wardrobe"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "ase. Cook top including burners to be cleaned and polished. Range hood to be cleaned including filters. All cupboards to be cleaned inside and out (don’t forget the tops of cupboard"
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "ean and polish all mirrors including wardrobe door mirrors. Venetian blinds/vertical blinds to be cleaned on both sides and free of dust. Drapes/blinds to"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "hed. GENERAL - all rooms Air vents to be dusted and free of cobwebs. Windows to be cleaned inside and out. Fly screens to be removed carefully and"
+          },
+          "binWash": {
+            "hit": true,
+            "snippet": "should they not meet professional standard of cleanliness. RUBBISH BINS All rubbish, recycle and gardening bins are to be left empty and clean. Please note rubbish removal will incur a charge. OUTSIDE AREA Lawns"
+          },
+          "wallSugarSoap": {
+            "hit": true,
+            "snippet": "es and power points to be cleaned. Marks to be removed from walls. Note - use sugar soap only. All light fittings to be cleaned and free from insects. Bulbs to be repla"
+          }
+        }
+      },
+      {
+        "name": "Property People Realty",
+        "domain": "propertypeople.net.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & SEQ",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": false,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "ws, sills and tracks cleaned and le free of dust and debris Ceiling fan blades cleaned (if applicable) Fireplace / woodburner to be cleared of ash and"
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "ays and hot plates Splashbacks cleaned Exhaust fan covers / Rangehood cleaned Dishwasher cleaned including filter cleared and door le ajar Waste disposal emptied Sinks and drain board cleaned A"
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "h incidence of damage occurring Drapes / Curtains, Nets and Blinds to be removed, gently cleaned and re-hung (if possible, without damage) Light s"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "Driveway and Paving to be swept and le free of debris. Any oil stains are to be removed Cobwebs removed from eaves, external light fittings, carports"
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Sphere Property (SEQ)",
+        "domain": "spheregoldcoast.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "SEQ South",
+        "sourceKinds": [
+          "pdf"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": true,
+        "carpetMode": "not_mentioned",
+        "carpetMentioned": false,
+        "requiresPestFleaCert": false,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": true,
+        "notesOpenTenantChoice": true,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": false,
+            "snippet": null
+          },
+          "acFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "rangehoodFilters": {
+            "hit": false,
+            "snippet": null
+          },
+          "windowTracks": {
+            "hit": false,
+            "snippet": null
+          },
+          "venetianBlinds": {
+            "hit": false,
+            "snippet": null
+          },
+          "garageOilCobwebs": {
+            "hit": false,
+            "snippet": null
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      },
+      {
+        "name": "Common Sense Property",
+        "domain": "commonsenseproperty.com.au",
+        "segment": "Brisbane Independent PM Agencies",
+        "area": "Greater Brisbane & SEQ",
+        "sourceKinds": [
+          "html"
+        ],
+        "citesForm14a": false,
+        "discloses3DayRule": false,
+        "carpetMode": "conditional_pet_or_lease",
+        "carpetMentioned": true,
+        "requiresPestFleaCert": true,
+        "mentionsFairWear": true,
+        "promotesPreferredCleaner": false,
+        "notesOpenTenantChoice": false,
+        "failPoints": {
+          "ceilingFans": {
+            "hit": true,
+            "snippet": "nd drawers inside and out. Remove dust from light fittings, ceiling fans, vents and accessible air-conditioning filters. Ensure all light globes are wor"
+          },
+          "acFilters": {
+            "hit": true,
+            "snippet": "ust from light fittings, ceiling fans, vents and accessible air-conditioning filters. Ensure all light globes are working where replacement is the tenant's responsi"
+          },
+          "rangehoodFilters": {
+            "hit": true,
+            "snippet": "s. Kitchen Leave the kitchen ready Clean the oven, cooktop, rangehood, splashback and surrounding surfaces thoroughly. Clean rangehood filters and remove grease build-up. Clean cupboards, drawers, pantry shelving and benc"
+          },
+          "windowTracks": {
+            "hit": true,
+            "snippet": "ors, door frames, switches and power points. Clean windows, window tracks, sills, glass doors and accessible screens. Clean blinds, curtains and other wi"
+          },
+          "venetianBlinds": {
+            "hit": true,
+            "snippet": "ow tracks, sills, glass doors and accessible screens. Clean blinds, curtains and other window coverings as required. Clean built-in cupboards, war"
+          },
+          "garageOilCobwebs": {
+            "hit": true,
+            "snippet": "ing carpets and mopping hard floors. Remove marks, dust and cobwebs from walls, skirting boards, doors, door frames, switches and power points. Cle"
+          },
+          "binWash": {
+            "hit": false,
+            "snippet": null
+          },
+          "wallSugarSoap": {
+            "hit": false,
+            "snippet": null
+          }
+        }
+      }
+    ]
+  },
+  "transparencyStudy": {
+    "readableSites": 72,
+    "totals": {
+      "publishesFullBondPricing": 32,
+      "publishesFullBondPricingPct": 44,
+      "publishesTeaserPricingOnly": 5,
+      "publishesTeaserPricingOnlyPct": 7,
+      "publishesAnyPricing": 37,
+      "publishesAnyPricingPct": 51,
+      "quoteOnly": 35,
+      "quoteOnlyPct": 49,
+      "noFullBondPrice": 40,
+      "noFullBondPricePct": 56,
+      "disclosesGst": 12,
+      "disclosesGstPct": 17,
+      "disclosesExcludedAddons": 30,
+      "disclosesExcludedAddonsPct": 42,
+      "disclosesCarpetExtra": 45,
+      "disclosesCarpetExtraPct": 63,
+      "disclosesPestExtra": 34,
+      "disclosesPestExtraPct": 47,
+      "disclosesBlindsOrWallsExtra": 16,
+      "disclosesBlindsOrWallsExtraPct": 22,
+      "claimsBondGuarantee": 47,
+      "claimsBondGuaranteePct": 65,
+      "statesRecleanWindow": 38,
+      "statesRecleanWindowPct": 53,
+      "guaranteeClaimersWithWindow": 32,
+      "guaranteeClaimersWithWindowPct": 68,
+      "guaranteeClaimersWithoutWindow": 15,
+      "guaranteeClaimersWithoutWindowPct": 32,
+      "statesGuaranteeConditions": 17,
+      "statesGuaranteeConditionsPct": 24,
+      "guaranteeClaimersWithConditions": 15,
+      "guaranteeClaimersWithConditionsPct": 32,
+      "windowBuckets": {
+        "7 days": 12,
+        "5 days": 7,
+        "72h / 3 days": 15,
+        "24-48h": 4
+      },
+      "citesReiqOrRta": 24,
+      "citesReiqOrRtaPct": 33,
+      "citesReiq": 13,
+      "citesReiqPct": 18,
+      "citesRta": 16,
+      "citesRtaPct": 22,
+      "citesForm14aExplicit": 4,
+      "citesForm14aExplicitPct": 6,
+      "publishesAbn": 10,
+      "publishesAbnPct": 14,
+      "explicitPublicLiability": 14,
+      "explicitPublicLiabilityPct": 19,
+      "mentionsInsured": 48,
+      "mentionsInsuredPct": 67,
+      "publishesAbnAndPublicLiability": 1,
+      "publishesAbnAndPublicLiabilityPct": 1,
+      "publishesAbnOrPublicLiability": 23,
+      "publishesAbnOrPublicLiabilityPct": 32
+    },
+    "operators": [
+      {
+        "name": "ECO Cleaning Brisbane",
+        "domain": "ecocleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Swift Bond Cleaning Brisbane",
+        "domain": "swiftbondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Brisbane Bond Cleaners",
+        "domain": "brisbanebondcleaners.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Pro Bond Cleaning Brisbane",
+        "domain": "probondcleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "White Glove Cleaners Brisbane",
+        "domain": "whiteglovecleaners.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "TOP Bond Cleaning Brisbane",
+        "domain": "topbondcleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Reliable Bond Cleaning Brisbane",
+        "domain": "reliablebondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Shiny Bond Cleaning Brisbane",
+        "domain": "shinybondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": true,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "5 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Star Bond Cleaning Brisbane",
+        "domain": "starbondcleaning.net.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "5 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Superior Bond Cleaning Brisbane",
+        "domain": "superiorbondcleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "5 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "CleanBond",
+        "domain": "cleanbond.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Brisbane Cleaning Bond",
+        "domain": "brisbanecleaningbond.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Exit Clean Brisbane",
+        "domain": "exitcleanbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "My Bond Cleaning Brisbane",
+        "domain": "mybondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Rental Bond Cleaning Brisbane",
+        "domain": "rentalbondcleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Gold Star Bond Cleaning Brisbane",
+        "domain": "goldstarbondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": true,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "The Best Bond Cleaning Group",
+        "domain": "thebestbondcleaning.com",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Brisbane End of Lease Clean",
+        "domain": "brisbaneendofleaseclean.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": true,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "A1 Bond Cleaners",
+        "domain": "a1bondcleaners.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Bond Cleaning Annerley",
+        "domain": "bondcleaningannerley.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "JD Bond Cleaning Brisbane",
+        "domain": "jdbondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "GS Bond Cleaning Brisbane",
+        "domain": "gsbondcleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": true,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "5 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Ace Bond Cleaning",
+        "domain": "acebondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Ace Bond Cleaning Brisbane",
+        "domain": "acebondcleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "All Bond Clean Brisbane",
+        "domain": "allbondcleanbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Bond Cleaner North Brisbane",
+        "domain": "bondcleanernorthbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "We Bond Clean",
+        "domain": "webondclean.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": true,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Spark Bond Cleaning",
+        "domain": "sparkbondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": true,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Gleamify Bond Cleaning",
+        "domain": "gleamifybondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Fresh Bond Cleaning Brisbane",
+        "domain": "bondcleaning-brisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Shine Bond Cleaning Brisbane",
+        "domain": "shinebondclean.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "ABC Bond Cleaning Brisbane",
+        "domain": "abcbondcleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "24-48h",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Clean Cut Bond Cleaning",
+        "domain": "cleancutbondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "ECO Bond Cleaning Brisbane",
+        "domain": "ecobondcleaningbrisbane.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Platinum Bond Cleaning",
+        "domain": "platinumbondcleaning.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Bond Cleaning Brisbane AU",
+        "domain": "bondcleaningbrisbane.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Bond Cleaning Brisbane Co",
+        "domain": "bondcleaningbrisbaneco.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": true,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "A One Bond Cleaning Brisbane",
+        "domain": "aonebondcleaning.com",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Bond Cleaning Ipswich & SEQ",
+        "domain": "bondcleaningipswich.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Bond Cleaning Service Brisbane",
+        "domain": "bondcleaningservicebrisbane.com",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Full Bond Clean Brisbane",
+        "domain": "fullbondclean.com.au",
+        "segment": "Dedicated Brisbane Bond Specialists",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "EPS Clean",
+        "domain": "epsclean.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Nest Cleaning Brisbane",
+        "domain": "nestcleaningbrisbane.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "5 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "JMD Cleaning Services",
+        "domain": "jmdcleaning.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Cleanily",
+        "domain": "cleanily.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "5 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Brisbane Cleaning Angels",
+        "domain": "brisbanecleaningangels.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Jonis Cleaning",
+        "domain": "joniscleaning.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Cleaner On The Go",
+        "domain": "cleaneronthego.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "5 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Sunshine State Home Cleaning",
+        "domain": "sunshinestatehomecleaning.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": true,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Dash Cleaning",
+        "domain": "dashcleaning.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Local Bunch Cleaning",
+        "domain": "localbunchcleaning.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Easy Bliss Cleaning",
+        "domain": "easybliss.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Ousie Cleaning",
+        "domain": "ousie.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "The Sparkle Squad Cleaning",
+        "domain": "thesparklesquadcleaning.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "24-48h",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Shinex Cleaning Expert",
+        "domain": "shinexcleaningexpert.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Best Clean Services",
+        "domain": "bestcleanservices.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "North Brisbane Cleaning Company",
+        "domain": "northbrisbanecleaningcompany.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Bardon Clean",
+        "domain": "bardonclean.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Services Brisbane",
+        "domain": "servicesbrisbane.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "EcoServices Brisbane",
+        "domain": "ecoservicesau.com",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Pug Cleaning",
+        "domain": "pugcleaning.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "OzClean Brisbane",
+        "domain": "ozclean.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Unibond Expert Services",
+        "domain": "unibondexpertservices.com.au",
+        "segment": "Local Multi-Service Brisbane Cleaners",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "7 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Absolute Domestics",
+        "domain": "absolutedomestics.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": true,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Jims Cleaning",
+        "domain": "jimscleaning.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Simply Maid",
+        "domain": "simplymaid.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "24-48h",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "AustClean",
+        "domain": "austclean.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Whizz",
+        "domain": "whizz.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": true,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Fantastic Services Australia",
+        "domain": "fantasticservicesgroup.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "Call The Cleaners",
+        "domain": "callthecleaners.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": false,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "24-48h",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      },
+      {
+        "name": "Calibre Cleaning",
+        "domain": "calibrecleaning.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": true,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": false,
+        "disclosesGst": true,
+        "claimsBondGuarantee": true,
+        "statesRecleanWindow": true,
+        "recleanWindowBucket": "72h / 3 days",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": true
+      },
+      {
+        "name": "VIP Home Services",
+        "domain": "viphomeservices.com.au",
+        "segment": "National Franchises & Multi-City Platforms",
+        "publishesFullBondPricing": false,
+        "publishesTeaserPricingOnly": false,
+        "quoteOnly": true,
+        "disclosesGst": false,
+        "claimsBondGuarantee": false,
+        "statesRecleanWindow": false,
+        "recleanWindowBucket": "",
+        "citesForm14aExplicit": false,
+        "publishesAbn": false,
+        "explicitPublicLiability": false
+      }
+    ]
+  },
+  "geography": {
+    "regions": [
+      {
+        "id": "inner",
+        "label": ""
+      },
+      {
+        "id": "southside",
+        "label": ""
+      },
+      {
+        "id": "northside",
+        "label": ""
+      },
+      {
+        "id": "west",
+        "label": ""
+      },
+      {
+        "id": "east",
+        "label": ""
+      },
+      {
+        "id": "moreton",
+        "label": ""
+      }
+    ],
+    "regionalHubs": [
+      {
+        "slug": "bond-cleaning-north-brisbane",
+        "label": "North Brisbane",
+        "suburbCount": 7,
+        "url": "https://bondcleanbrisbane.com/bond-cleaning-north-brisbane/"
+      },
+      {
+        "slug": "bond-cleaning-southside-brisbane",
+        "label": "Southside Brisbane",
+        "suburbCount": 8,
+        "url": "https://bondcleanbrisbane.com/bond-cleaning-southside-brisbane/"
+      },
+      {
+        "slug": "bond-cleaning-western-suburbs-brisbane",
+        "label": "Western Suburbs",
+        "suburbCount": 6,
+        "url": "https://bondcleanbrisbane.com/bond-cleaning-western-suburbs-brisbane/"
+      },
+      {
+        "slug": "bond-cleaning-bayside-brisbane",
+        "label": "Eastern & Bayside",
+        "suburbCount": 6,
+        "url": "https://bondcleanbrisbane.com/bond-cleaning-bayside-brisbane/"
+      }
+    ],
+    "suburbs": [
+      {
+        "slug": "annerley",
+        "name": "Annerley",
+        "postcode": "4103",
+        "region": "southside",
+        "distance": "4 km south of Brisbane CBD",
+        "rateRange": "$320 - $470 for 1-2 bed units; $560 - $740 for 3-4 bed Queenslanders",
+        "url": "https://bondcleanbrisbane.com/suburbs/annerley/"
+      },
+      {
+        "slug": "toowong",
+        "name": "Toowong",
+        "postcode": "4066",
+        "region": "west",
+        "distance": "5 km west of Brisbane CBD",
+        "rateRange": "$310 - $490 for 1-2 bed Toowong units; $580 - $760 for 3-4 bed hillside homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/toowong/"
+      },
+      {
+        "slug": "paddington",
+        "name": "Paddington",
+        "postcode": "4064",
+        "region": "inner",
+        "distance": "2 km west of Brisbane CBD",
+        "rateRange": "$350 - $520 for cottages and 2 bed flats; $620 - $890 for renovated 3-4 bed Queenslanders",
+        "url": "https://bondcleanbrisbane.com/suburbs/paddington/"
+      },
+      {
+        "slug": "west-end",
+        "name": "West End",
+        "postcode": "4101",
+        "region": "inner",
+        "distance": "2 km southwest of Brisbane CBD",
+        "rateRange": "$310 - $510 for 1-2 bed West End apartments; $580 - $780 for 3-4 bed cottages",
+        "url": "https://bondcleanbrisbane.com/suburbs/west-end/"
+      },
+      {
+        "slug": "new-farm",
+        "name": "New Farm",
+        "postcode": "4005",
+        "region": "inner",
+        "distance": "2 km east of Brisbane CBD",
+        "rateRange": "$330 - $540 for 1-2 bed New Farm flats; $630 - $920 for executive residences",
+        "url": "https://bondcleanbrisbane.com/suburbs/new-farm/"
+      },
+      {
+        "slug": "bulimba",
+        "name": "Bulimba",
+        "postcode": "4171",
+        "region": "east",
+        "distance": "4 km northeast of Brisbane CBD",
+        "rateRange": "$340 - $530 for 1-2 bed Bulimba units; $640 - $940 for large 4-bed family homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/bulimba/"
+      },
+      {
+        "slug": "ascot",
+        "name": "Ascot",
+        "postcode": "4007",
+        "region": "northside",
+        "distance": "6 km northeast of Brisbane CBD",
+        "rateRange": "$340 - $540 for Ascot apartments; $660 - $980 for executive 4-5 bed homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/ascot/"
+      },
+      {
+        "slug": "indooroopilly",
+        "name": "Indooroopilly",
+        "postcode": "4068",
+        "region": "west",
+        "distance": "7 km west of Brisbane CBD",
+        "rateRange": "$320 - $500 for Indooroopilly units; $600 - $840 for 3-4 bed family houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/indooroopilly/"
+      },
+      {
+        "slug": "chermside",
+        "name": "Chermside",
+        "postcode": "4032",
+        "region": "northside",
+        "distance": "9 km north of Brisbane CBD",
+        "rateRange": "$310 - $480 for 1-2 bed Chermside apartments; $560 - $760 for 3-4 bed homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/chermside/"
+      },
+      {
+        "slug": "mount-gravatt",
+        "name": "Mount Gravatt",
+        "postcode": "4122",
+        "region": "southside",
+        "distance": "10 km southeast of Brisbane CBD",
+        "rateRange": "$320 - $490 for units and townhouses; $570 - $790 for 3-4 bed brick family homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/mount-gravatt/"
+      },
+      {
+        "slug": "kenmore",
+        "name": "Kenmore",
+        "postcode": "4069",
+        "region": "west",
+        "distance": "10 km west of Brisbane CBD",
+        "rateRange": "$450 - $640 for 3 bed townhouses; $680 - $960 for 4-5 bed family homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/kenmore/"
+      },
+      {
+        "slug": "south-brisbane",
+        "name": "South Brisbane",
+        "postcode": "4101",
+        "region": "inner",
+        "distance": "1 km south of Brisbane CBD",
+        "rateRange": "$290 - $490 for studio, 1 bed, and 2 bed South Brisbane apartments",
+        "url": "https://bondcleanbrisbane.com/suburbs/south-brisbane/"
+      },
+      {
+        "slug": "fortitude-valley",
+        "name": "Fortitude Valley",
+        "postcode": "4006",
+        "region": "inner",
+        "distance": "2 km northeast of Brisbane CBD",
+        "rateRange": "$285 - $485 for studio, 1 bed, and 2 bed Fortitude Valley apartments",
+        "url": "https://bondcleanbrisbane.com/suburbs/fortitude-valley/"
+      },
+      {
+        "slug": "kangaroo-point",
+        "name": "Kangaroo Point",
+        "postcode": "4169",
+        "region": "inner",
+        "distance": "2 km east of Brisbane CBD",
+        "rateRange": "$310 - $520 for 1-2 bed apartments; $560 - $760 for 3 bed river residences",
+        "url": "https://bondcleanbrisbane.com/suburbs/kangaroo-point/"
+      },
+      {
+        "slug": "st-lucia",
+        "name": "St Lucia",
+        "postcode": "4067",
+        "region": "west",
+        "distance": "6 km southwest of Brisbane CBD",
+        "rateRange": "$305 - $480 for 1-2 bed UQ apartments; $590 - $840 for 3-4 bed St Lucia houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/st-lucia/"
+      },
+      {
+        "slug": "coorparoo",
+        "name": "Coorparoo",
+        "postcode": "4151",
+        "region": "southside",
+        "distance": "5 km southeast of Brisbane CBD",
+        "rateRange": "$315 - $495 for 1-2 bed units; $580 - $790 for 3-4 bed Coorparoo houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/coorparoo/"
+      },
+      {
+        "slug": "nundah",
+        "name": "Nundah",
+        "postcode": "4012",
+        "region": "northside",
+        "distance": "8 km northeast of Brisbane CBD",
+        "rateRange": "$310 - $485 for 1-2 bed Nundah units; $560 - $760 for 3-4 bed townhouses and homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/nundah/"
+      },
+      {
+        "slug": "morningside",
+        "name": "Morningside",
+        "postcode": "4170",
+        "region": "east",
+        "distance": "5 km east of Brisbane CBD",
+        "rateRange": "$320 - $490 for units; $520 - $720 for 3 bed Morningside townhouses and houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/morningside/"
+      },
+      {
+        "slug": "brendale",
+        "name": "Brendale",
+        "postcode": "4500",
+        "region": "moreton",
+        "distance": "19 km north of Brisbane CBD",
+        "rateRange": "$360 - $560 for 2-3 bed townhouses; $610 - $820 for 4 bed homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/brendale/"
+      },
+      {
+        "slug": "doolandella",
+        "name": "Doolandella",
+        "postcode": "4077",
+        "region": "southside",
+        "distance": "15 km southwest of Brisbane CBD",
+        "rateRange": "$450 - $640 for 3 bed townhouses and homes; $650 - $840 for 4 bed family houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/doolandella/"
+      },
+      {
+        "slug": "mitchelton",
+        "name": "Mitchelton",
+        "postcode": "4053",
+        "region": "northside",
+        "distance": "8 km northwest of Brisbane CBD",
+        "rateRange": "$330 - $500 for Mitchelton units; $560 - $770 for 3-4 bed timber houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/mitchelton/"
+      },
+      {
+        "slug": "north-lakes",
+        "name": "North Lakes",
+        "postcode": "4509",
+        "region": "moreton",
+        "distance": "26 km north of Brisbane CBD",
+        "rateRange": "$430 - $590 for 3 bed townhouses; $630 - $920 for 4-5 bed North Lakes houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/north-lakes/"
+      },
+      {
+        "slug": "upper-kedron",
+        "name": "Upper Kedron",
+        "postcode": "4055",
+        "region": "moreton",
+        "distance": "12 km northwest of Brisbane CBD",
+        "rateRange": "$590 - $760 for 3-4 bed single-level homes; $760 - $980 for large 4-5 bed double-storeys",
+        "url": "https://bondcleanbrisbane.com/suburbs/upper-kedron/"
+      },
+      {
+        "slug": "east-brisbane",
+        "name": "East Brisbane",
+        "postcode": "4169",
+        "region": "east",
+        "distance": "2 km east of Brisbane CBD",
+        "rateRange": "$315 - $500 for 1-2 bed East Brisbane units; $580 - $790 for 3-4 bed cottages",
+        "url": "https://bondcleanbrisbane.com/suburbs/east-brisbane/"
+      },
+      {
+        "slug": "greenslopes",
+        "name": "Greenslopes",
+        "postcode": "4120",
+        "region": "southside",
+        "distance": "5 km south of Brisbane CBD",
+        "rateRange": "$310 - $480 for 1-2 bed Greenslopes units; $560 - $760 for 3-4 bed houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/greenslopes/"
+      },
+      {
+        "slug": "kelvin-grove",
+        "name": "Kelvin Grove",
+        "postcode": "4059",
+        "region": "inner",
+        "distance": "3 km northwest of Brisbane CBD",
+        "rateRange": "$295 - $475 for studio, 1 bed, and 2 bed units; $570 - $760 for 3-4 bed cottages",
+        "url": "https://bondcleanbrisbane.com/suburbs/kelvin-grove/"
+      },
+      {
+        "slug": "newstead",
+        "name": "Newstead",
+        "postcode": "4006",
+        "region": "inner",
+        "distance": "3 km northeast of Brisbane CBD",
+        "rateRange": "$315 - $520 for 1-2 bed Newstead apartments; $540 - $720 for 3 bed sky-homes",
+        "url": "https://bondcleanbrisbane.com/suburbs/newstead/"
+      },
+      {
+        "slug": "taringa",
+        "name": "Taringa",
+        "postcode": "4068",
+        "region": "west",
+        "distance": "6 km west of Brisbane CBD",
+        "rateRange": "$305 - $480 for 1-2 bed Taringa units; $560 - $760 for 3-4 bed townhouses and houses",
+        "url": "https://bondcleanbrisbane.com/suburbs/taringa/"
+      },
+      {
+        "slug": "woolloongabba",
+        "name": "Woolloongabba",
+        "postcode": "4102",
+        "region": "inner",
+        "distance": "2 km south of Brisbane CBD",
+        "rateRange": "$305 - $495 for 1-2 bed Gabba apartments; $560 - $760 for 3-4 bed cottages",
+        "url": "https://bondcleanbrisbane.com/suburbs/woolloongabba/"
+      }
+    ]
+  }
+}

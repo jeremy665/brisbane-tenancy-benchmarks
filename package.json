@@ -1,0 +1,54 @@
+{
+  "name": "brisbane-tenancy-benchmarks",
+  "version": "1.0.0",
+  "description": "Open CC-BY-4.0 / MIT empirical dataset library and CLI for 2026 Greater Brisbane bond cleaning (42 QLD property management agencies, 72 Brisbane cleaner websites, and 29 Brisbane suburb corridors).",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./data": "./data/benchmarks-v1.3.1.json"
+  },
+  "bin": {
+    "brisbane-tenancy-benchmarks": "./bin/cli.js"
+  },
+  "files": [
+    "src/",
+    "data/",
+    "bin/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "brisbane",
+    "queensland",
+    "rta",
+    "form-14a",
+    "open-data",
+    "tenancy",
+    "bond-cleaning",
+    "real-estate",
+    "australia",
+    "benchmarks"
+  ],
+  "author": "Bond Clean Brisbane <info@bondcleanbrisbane.com>",
+  "license": "MIT",
+  "homepage": "https://bondcleanbrisbane.com/brisbane-property-manager-exit-inspection-study-2026/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/brisbane-tenancy-benchmarks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/brisbane-tenancy-benchmarks/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
